@@ -1,0 +1,1 @@
+{ "name": "daypurse", "version": "1.0.0", "private": true, "description": "An account whose only currency is minutes of daylight", "engines": { "node": ">=20" }, "scripts": { "start": "node server.js", "test": "node --test" } }

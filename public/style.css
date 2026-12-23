@@ -25,6 +25,7 @@ p{margin:0 0 12px;max-width:66ch}a{color:inherit;text-underline-offset:3px}ul{pa
 nav{display:flex;gap:4px;overflow-x:auto}
 nav a{display:flex;align-items:center;min-height:44px;padding:0 14px;border-radius:22px;text-decoration:none;font-weight:600;white-space:nowrap}
 nav a[aria-current]{background:var(--c-ink);color:var(--c-bg)}
+@media(max-width:1240px){#top{padding-inline:clamp(16px,4vw,40px)}}
 @media(max-width:760px){
   body.app{padding-bottom:64px}
   .app nav{position:fixed;inset:auto 0 0 0;z-index:5;background:var(--bg);color:var(--ink);border-top:1px solid var(--line);justify-content:space-around;gap:0;padding:6px 4px}
